@@ -1,0 +1,7 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <rect width="128" height="128" rx="16" fill="#1e1e1e"/>
+  <path d="M30 40 L50 40 L50 50 L30 50 Z M30 60 L70 60 L70 70 L30 70 Z M30 80 L60 80 L60 90 L30 90 Z" fill="#4EC9B0"/>
+  <circle cx="90" cy="50" r="12" fill="#569CD6"/>
+  <circle cx="90" cy="80" r="12" fill="#4EC9B0"/>
+  <text x="64" y="110" font-family="Arial, sans-serif" font-size="14" fill="#CCCCCC" text-anchor="middle">FreeFormatter</text>
+</svg>

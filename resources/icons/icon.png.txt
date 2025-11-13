@@ -1,0 +1,4 @@
+This is a placeholder for the extension icon (128x128 PNG).
+To generate a proper icon, use an image editor or convert the SVG to PNG:
+- Use online tools like CloudConvert or SVGOMG
+- Or use ImageMagick: convert icon-dark.svg -resize 128x128 icon.png

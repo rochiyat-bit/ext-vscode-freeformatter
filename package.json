@@ -1,0 +1,414 @@
+{
+  "name": "freeformatter-pro",
+  "displayName": "FreeFormatter Pro - 50+ Dev Tools",
+  "description": "Complete suite of formatters, validators, converters, encoders, generators and utilities for developers",
+  "version": "1.0.0",
+  "publisher": "freeformatter",
+  "icon": "resources/icons/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Formatters",
+    "Linters",
+    "Other"
+  ],
+  "keywords": [
+    "formatter",
+    "beautifier",
+    "validator",
+    "converter",
+    "json",
+    "xml",
+    "html",
+    "sql",
+    "base64",
+    "encoder",
+    "minifier",
+    "regex",
+    "xpath",
+    "utilities"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "freeformatter-explorer",
+          "title": "FreeFormatter",
+          "icon": "resources/icons/icon-dark.svg"
+        }
+      ]
+    },
+    "views": {
+      "freeformatter-explorer": [
+        {
+          "id": "freeformatterToolsView",
+          "name": "Tools"
+        },
+        {
+          "id": "freeformatterFavoritesView",
+          "name": "Favorites"
+        },
+        {
+          "id": "freeformatterHistoryView",
+          "name": "Recent"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "freeformatter.openPanel",
+        "title": "Open FreeFormatter Panel",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.json.format",
+        "title": "Format JSON",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.json.validate",
+        "title": "Validate JSON",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.json.minify",
+        "title": "Minify JSON",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.json.escape",
+        "title": "Escape JSON",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.html.format",
+        "title": "Format HTML",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.html.validate",
+        "title": "Validate HTML",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.html.minify",
+        "title": "Minify HTML",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.html.escape",
+        "title": "Escape HTML",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.xml.format",
+        "title": "Format XML",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.xml.validate",
+        "title": "Validate XML",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.xml.xpath",
+        "title": "Test XPath",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.xml.escape",
+        "title": "Escape XML",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.xml.toJson",
+        "title": "XML to JSON",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.sql.format",
+        "title": "Format SQL",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.sql.escape",
+        "title": "Escape SQL",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.js.beautify",
+        "title": "Beautify JavaScript",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.js.minify",
+        "title": "Minify JavaScript",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.css.beautify",
+        "title": "Beautify CSS",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.css.minify",
+        "title": "Minify CSS",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.convert.xmlToJson",
+        "title": "Convert XML to JSON",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.convert.jsonToXml",
+        "title": "Convert JSON to XML",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.convert.yamlToJson",
+        "title": "Convert YAML to JSON",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.convert.jsonToYaml",
+        "title": "Convert JSON to YAML",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.encode.url",
+        "title": "URL Encode/Decode",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.encode.base64",
+        "title": "Base64 Encode/Decode",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.test.regex",
+        "title": "Test Regular Expression",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.generate.uuid",
+        "title": "Generate UUID",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.generate.lorem",
+        "title": "Generate Lorem Ipsum",
+        "category": "FreeFormatter"
+      },
+      {
+        "command": "freeformatter.crypto.hash",
+        "title": "Generate Hash",
+        "category": "FreeFormatter"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "freeformatter.json.format",
+        "key": "ctrl+alt+j",
+        "mac": "cmd+alt+j",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "freeformatter.html.format",
+        "key": "ctrl+alt+h",
+        "mac": "cmd+alt+h",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "freeformatter.xml.format",
+        "key": "ctrl+alt+x",
+        "mac": "cmd+alt+x",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "freeformatter.sql.format",
+        "key": "ctrl+alt+s",
+        "mac": "cmd+alt+s",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "freeformatter.openPanel",
+        "key": "ctrl+alt+f",
+        "mac": "cmd+alt+f"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "submenu": "freeformatter.submenu",
+          "group": "1_modification"
+        }
+      ],
+      "freeformatter.submenu": [
+        {
+          "command": "freeformatter.json.format",
+          "when": "editorLangId == json || editorLangId == jsonc",
+          "group": "1_format"
+        },
+        {
+          "command": "freeformatter.json.validate",
+          "when": "editorLangId == json || editorLangId == jsonc",
+          "group": "2_validate"
+        },
+        {
+          "command": "freeformatter.json.minify",
+          "when": "editorLangId == json || editorLangId == jsonc",
+          "group": "3_transform"
+        },
+        {
+          "command": "freeformatter.html.format",
+          "when": "editorLangId == html",
+          "group": "1_format"
+        },
+        {
+          "command": "freeformatter.html.validate",
+          "when": "editorLangId == html",
+          "group": "2_validate"
+        },
+        {
+          "command": "freeformatter.xml.format",
+          "when": "editorLangId == xml",
+          "group": "1_format"
+        },
+        {
+          "command": "freeformatter.xml.validate",
+          "when": "editorLangId == xml",
+          "group": "2_validate"
+        },
+        {
+          "command": "freeformatter.sql.format",
+          "when": "editorLangId == sql",
+          "group": "1_format"
+        },
+        {
+          "command": "freeformatter.encode.url",
+          "group": "4_encode"
+        },
+        {
+          "command": "freeformatter.encode.base64",
+          "group": "4_encode"
+        }
+      ]
+    },
+    "submenus": [
+      {
+        "id": "freeformatter.submenu",
+        "label": "FreeFormatter"
+      }
+    ],
+    "configuration": {
+      "title": "FreeFormatter",
+      "properties": {
+        "freeformatter.json.defaultIndentation": {
+          "type": "number",
+          "default": 2,
+          "enum": [2, 3, 4],
+          "description": "Default indentation for JSON formatting"
+        },
+        "freeformatter.json.sortKeys": {
+          "type": "boolean",
+          "default": false,
+          "description": "Sort object keys alphabetically when formatting JSON"
+        },
+        "freeformatter.json.trailingComma": {
+          "type": "boolean",
+          "default": false,
+          "description": "Add trailing commas in JSON (JSON5 style)"
+        },
+        "freeformatter.html.indentSize": {
+          "type": "number",
+          "default": 2,
+          "enum": [2, 3, 4],
+          "description": "Indentation size for HTML formatting"
+        },
+        "freeformatter.html.wrapLineLength": {
+          "type": "number",
+          "default": 120,
+          "description": "Wrap lines at this column length (0 = no wrap)"
+        },
+        "freeformatter.xml.indentSize": {
+          "type": "number",
+          "default": 2,
+          "enum": [2, 3, 4],
+          "description": "Indentation size for XML formatting"
+        },
+        "freeformatter.sql.keywordCase": {
+          "type": "string",
+          "default": "upper",
+          "enum": ["upper", "lower", "capitalize"],
+          "description": "Case transformation for SQL keywords"
+        },
+        "freeformatter.autoFormat.enabled": {
+          "type": "boolean",
+          "default": false,
+          "description": "Enable auto-format on save"
+        },
+        "freeformatter.validation.showInlineErrors": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show validation errors inline in the editor"
+        },
+        "freeformatter.general.theme": {
+          "type": "string",
+          "default": "auto",
+          "enum": ["auto", "light", "dark"],
+          "description": "Theme for webview panels"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run package",
+    "compile": "webpack",
+    "watch": "webpack --watch",
+    "package": "webpack --mode production --devtool hidden-source-map",
+    "compile-tests": "tsc -p . --outDir out",
+    "watch-tests": "tsc -p . -w --outDir out",
+    "pretest": "npm run compile-tests && npm run compile && npm run lint",
+    "lint": "eslint src --ext ts",
+    "test": "node ./out/test/runTest.js"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "@types/node": "20.x",
+    "@types/js-beautify": "^1.14.3",
+    "@types/papaparse": "^5.3.14",
+    "@types/uuid": "^9.0.7",
+    "@typescript-eslint/eslint-plugin": "^6.15.0",
+    "@typescript-eslint/parser": "^6.15.0",
+    "@vscode/test-electron": "^2.3.8",
+    "eslint": "^8.56.0",
+    "typescript": "^5.3.3",
+    "webpack": "^5.89.0",
+    "webpack-cli": "^5.1.4",
+    "ts-loader": "^9.5.1"
+  },
+  "dependencies": {
+    "js-beautify": "^1.14.11",
+    "prettier": "^3.1.1",
+    "xml-formatter": "^3.6.2",
+    "sql-formatter": "^15.0.2",
+    "fast-xml-parser": "^4.3.3",
+    "yaml": "^2.3.4",
+    "papaparse": "^5.4.1",
+    "ajv": "^8.12.0",
+    "xpath": "^0.0.32",
+    "jsdom": "^23.0.1",
+    "qrcode": "^1.5.3",
+    "uuid": "^9.0.1",
+    "crypto-js": "^4.2.0",
+    "iconv-lite": "^0.6.3",
+    "uglify-js": "^3.17.4",
+    "csso": "^5.0.5"
+  }
+}
